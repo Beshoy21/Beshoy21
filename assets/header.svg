@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" role="img" aria-labelledby="t d">
+  <title id="t">Beshoy Hany Mikhael, Software Engineer</title>
+  <desc id="d">Third-year Software Engineering student at Cairo University. Full-stack web with React, Node.js and Express. Open to software engineering internships.</desc>
+  <!-- To change a rotating line: edit its text, set steps(N) to its character count, and set the w variable and textLength to N x 12. -->
+  <style>
+    .name { font: 700 54px "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #e6edf3; letter-spacing: -1px; }
+    .role { font: 400 25px "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #9198a1; }
+    .type { font: 400 20px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; fill: #58a6ff; }
+    .line { opacity: 0; animation: show 15s step-end infinite; }
+    .cover { animation: type 15s infinite; }
+    .l1 .cover { --w: 576px; animation-timing-function: steps(48); }
+    .l2 .cover { --w: 468px; animation-timing-function: steps(39); }
+    .l3 .cover { --w: 480px; animation-timing-function: steps(40); }
+    .l2, .l2 .cover { animation-delay: 5s; }
+    .l3, .l3 .cover { animation-delay: 10s; }
+    @keyframes show { 0% { opacity: 1; } 33.33%, 100% { opacity: 0; } }
+    @keyframes type { 0% { transform: translateX(0); } 14%, 100% { transform: translateX(var(--w)); } }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .cover { animation: none; }
+      .l1 { opacity: 1; }
+      .cover { display: none; }
+    }
+  </style>
+  <defs><clipPath id="card"><rect x="4" y="4" width="892" height="222"/></clipPath></defs>
+  <rect x="1" y="1" width="898" height="228" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text class="name" x="48" y="92">Beshoy Hany Mikhael</text>
+  <text class="role" x="50" y="132">Software Engineer</text>
+  <g clip-path="url(#card)">
+    <g class="line l1">
+      <text class="type" x="50" y="184" textLength="576">Software Engineering student at Cairo University</text>
+      <g class="cover"><rect x="50" y="162" width="840" height="32" fill="#0d1117"/><rect x="52" y="166" width="2" height="22" fill="#58a6ff"/></g>
+    </g>
+    <g class="line l2">
+      <text class="type" x="50" y="184" textLength="468">Full-stack web: React, Node.js, Express</text>
+      <g class="cover"><rect x="50" y="162" width="840" height="32" fill="#0d1117"/><rect x="52" y="166" width="2" height="22" fill="#58a6ff"/></g>
+    </g>
+    <g class="line l3">
+      <text class="type" x="50" y="184" textLength="480">Open to software engineering internships</text>
+      <g class="cover"><rect x="50" y="162" width="840" height="32" fill="#0d1117"/><rect x="52" y="166" width="2" height="22" fill="#58a6ff"/></g>
+    </g>
+  </g>
+</svg>
